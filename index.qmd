@@ -11,6 +11,6 @@ about:
       href: https://github.com/schoel3-png
 ---
 
-## Me
+## About Me
 
 My name is Noelle and this is my website. I am currently a St. Olaf college senior studying Math, Statistics and Data Science, and Environmental Studies. I enjoy being outdoors, reading, animated movies, and most any sport.
