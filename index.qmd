@@ -1,5 +1,8 @@
 ---
 title: "Noelle Schoeld"
+image: media/IMG_1532.jpeg
+about:
+  template: trestles
 ---
 
 This is a Quarto website.
