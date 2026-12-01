@@ -1,5 +1,5 @@
 ---
-title: "schoel3-png.github.io"
+title: "Noelle Schoeld"
 ---
 
 This is a Quarto website.
