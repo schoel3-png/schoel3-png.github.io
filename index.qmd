@@ -1,10 +1,16 @@
 ---
 title: "Noelle Schoeld"
 image: media/IMG_1532.jpeg
+toc: false
 about:
   template: trestles
+  image-shape: rectangle
+  image-width: 17em
+  links: 
+    - text: GitHub
+      href: https://github.com/schoel3-png
 ---
 
-This is a Quarto website.
+## Me
 
-To learn more about Quarto websites visit <https://quarto.org/docs/websites>.
+My name is Noelle and this is my website. I am currently a St. Olaf college senior studying Math, Statistics and Data Science, and Environmental Studies. I enjoy being outdoors, reading, animated movies, and most any sport.

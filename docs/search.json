@@ -4,7 +4,7 @@
     "href": "index.html",
     "title": "Noelle Schoeld",
     "section": "",
-    "text": "This is a Quarto website.\nTo learn more about Quarto websites visit https://quarto.org/docs/websites."
+    "text": "My name is Noelle and this is my website. I am currently a St. Olaf college senior studying Math, Statistics and Data Science, and Environmental Studies. I enjoy being outdoors, reading, animated movies, and most any sport."
   },
   {
     "objectID": "about.html",
@@ -12,5 +12,19 @@
     "title": "About",
     "section": "",
     "text": "About this site"
+  },
+  {
+    "objectID": "index.html#hello",
+    "href": "index.html#hello",
+    "title": "Noelle Schoeld",
+    "section": "",
+    "text": "My name is Noelle and this is my website. I am currently a St. Olaf college senior studying Math, Statistics and Data Science, and Environmental Studies. I enjoy being outdoors, reading, and most any sport."
+  },
+  {
+    "objectID": "index.html#me",
+    "href": "index.html#me",
+    "title": "Noelle Schoeld",
+    "section": "",
+    "text": "My name is Noelle and this is my website. I am currently a St. Olaf college senior studying Math, Statistics and Data Science, and Environmental Studies. I enjoy being outdoors, reading, animated movies, and most any sport."
   }
 ]
