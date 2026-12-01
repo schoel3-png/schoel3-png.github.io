@@ -3,7 +3,7 @@ project:
   output-dir: docs
 
 website:
-  title: "schoel3-png.github.io"
+  title: "Noelle Schoeld"
   navbar:
     left:
       - href: index.qmd
