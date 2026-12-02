@@ -89,5 +89,12 @@
     "title": "Noelle Schoeld",
     "section": "",
     "text": "My name is Noelle and this is my website. I am currently a St. Olaf college senior studying Math, Statistics and Data Science, and Environmental Studies. I enjoy being outdoors, reading, animated movies, and most any sport."
+  },
+  {
+    "objectID": "12_maps.html",
+    "href": "12_maps.html",
+    "title": "Mapping __ Accross The United States",
+    "section": "",
+    "text": "You can download this .qmd file from here. Just hit the Download Raw File button.\n\nChoropleth Maps\nWhen you have specific regions (e.g. countries, states, counties, census tracts,…) and a value associated with each region.\nA choropleth map will color the entire region according to the value. For example, let’s consider state vaccination data from March 2021.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nlibrary(sf)\n\nLinking to GEOS 3.14.1, GDAL 3.12.1, PROJ 9.7.1; sf_use_s2() is TRUE\n\nlibrary(maps)\nlibrary(sf)\nstates &lt;- read_sf(\"https://rstudio.github.io/leaflet/json/us-states.geojson\")\n\nstates &lt;- states|&gt;\n  mutate(name = str_to_lower(name),\n         name = str_remove_all(name, \" \"))"
   }
 ]
