@@ -2,6 +2,8 @@
 title: "Mapping SAT Data Accross The United States"
 ---
 
+Data from [Bill Basener](https://www.kaggle.com/datasets/billbasener/sat-score-data-by-state) on Kaggle.
+
 ## Mapping Average Scores Accross States
 
 
@@ -17,13 +19,6 @@ library(dplyr)
 library(leaflet)
 ```
 
-
-### Choropleth Maps
-
-When you have specific regions (e.g. countries, states, counties, census tracts,...) and a value associated with each region. 
-
-A choropleth map will color the entire region according to the value. 
-For example, let's consider state vaccination data from March 2021.
 
 ```{r}
 #| message: false
